@@ -1,0 +1,48 @@
+[
+  {
+    "label": "airtime",
+    "type": "detector",
+    "t_start_ns": 12010000000,
+    "t_end_ns": 12330000000,
+    "confidence": 0.996,
+    "atomic_sequence": null,
+    "source": "bikeimu.airtime",
+    "annotator": "bikeimu-v0",
+    "duration_s": 0.32
+  },
+  {
+    "label": "airtime",
+    "type": "detector",
+    "t_start_ns": 12520000000,
+    "t_end_ns": 12760000000,
+    "confidence": 0.793,
+    "atomic_sequence": null,
+    "source": "bikeimu.airtime",
+    "annotator": "bikeimu-v0",
+    "duration_s": 0.24
+  },
+  {
+    "label": "impact",
+    "type": "detector",
+    "t_start_ns": 5260000000,
+    "t_end_ns": 5260000000,
+    "confidence": 0.747,
+    "atomic_sequence": null,
+    "source": "bikeimu.impact",
+    "annotator": "bikeimu-v0",
+    "peak_g": 9.0,
+    "clipped": false
+  },
+  {
+    "label": "impact",
+    "type": "detector",
+    "t_start_ns": 6340000000,
+    "t_end_ns": 6340000000,
+    "confidence": 0.505,
+    "atomic_sequence": null,
+    "source": "bikeimu.impact",
+    "annotator": "bikeimu-v0",
+    "peak_g": 6.1,
+    "clipped": false
+  }
+]
