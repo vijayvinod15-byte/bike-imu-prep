@@ -1,8 +1,8 @@
 #pragma once
 
-class highpass {
+class HighPass {
 public:
-    highpass(double a) : a_(a) {}
+    HighPass(double a) : a_(a) {}
 
     double step(double x) {
         double y = a_ * (prev_out_ + x - prev_in_);
