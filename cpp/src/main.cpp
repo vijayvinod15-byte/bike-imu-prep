@@ -1,12 +1,13 @@
 #include <iostream>
-#include "highpass.h"
+#include "resampler.h"
 
 int main() {
-    highpass hp(0.98);
-    for (int n = 0; n < 300; n++) {
-        double y = hp.step(0.1);
-        if (n % 50 == 0) {
-            std::cout << "sample " << n << ": " << y << std::endl;
+    resampler rs(10.0);
+    double times[] = {1.2, 10.3, 19.8, 30.4, 40.1};
+    for (double t : times) {
+        double x = 2.0 * t;
+        for (auto& p : rs.push(t, x)) {
+            std::cout << "grid " << p.first << " ms: " << p.second << std::endl;
         }
     }
     return 0;
