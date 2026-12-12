@@ -11,3 +11,11 @@ enable_testing()
 add_executable(test_highpass tests/test_highpass.cpp)
 target_include_directories(test_highpass PRIVATE src)
 add_test(NAME highpass COMMAND test_highpass)
+
+add_executable(test_resampler tests/test_resampler.cpp)
+target_include_directories(test_resampler PRIVATE src)
+add_test(NAME resampler COMMAND test_resampler)
+
+add_executable(test_alignment tests/test_alignment.cpp)
+target_include_directories(test_alignment PRIVATE src)
+add_test(NAME alignment COMMAND test_alignment)

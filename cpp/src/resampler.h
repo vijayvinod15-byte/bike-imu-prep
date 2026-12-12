@@ -3,7 +3,7 @@
 #include <utility>
 #include <cmath>
 
-class resampler {
+class Resampler {
     public:    
     std::vector<std::pair<double, double>> push(double t, double x) {
         std::vector<std::pair<double, double>> out;
@@ -26,7 +26,7 @@ class resampler {
         prev_x_ = x;
         return out;
     }
-    resampler(double period) : period_(period) {}
+    Resampler(double period) : period_(period) {}
     private:
     double period_;
     bool has_prev_ = false;
