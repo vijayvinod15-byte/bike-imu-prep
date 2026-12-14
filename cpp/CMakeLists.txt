@@ -19,3 +19,7 @@ add_test(NAME resampler COMMAND test_resampler)
 add_executable(test_alignment tests/test_alignment.cpp)
 target_include_directories(test_alignment PRIVATE src)
 add_test(NAME alignment COMMAND test_alignment)
+
+add_executable(test_travel tests/test_travel.cpp)
+target_include_directories(test_travel PRIVATE src)
+add_test(NAME travel COMMAND test_travel)
