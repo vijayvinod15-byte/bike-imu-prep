@@ -1,5 +1,21 @@
 # bike-imu-prep
 
+## Project status
+
+**Python reference (complete).** Built with help from an AI coding agent. It simulates rides, estimates fork travel and detects airtime. Results are below.
+
+**C++ port (in progress).** Written by me, step by step, for real-time use on a Raspberry Pi. See [`cpp/README.md`](cpp/README.md).
+
+| Component | Status | Expected output |
+|---|---|---|
+| High-pass filter | Done, tested | Bias of 0.1 decays to ~0 within 2.5 s |
+| Resampler | Done, tested | Jittery readings land exactly on a 10 ms grid |
+| Mounting alignment | Done, tested | Tilted sensor: still gives 0, bump gives correct value |
+| Travel estimator | Done, tested | No drift with bias; 7.4 mm RMSE on a moving fork |
+| Airtime detector | Next | Airtime F1 around 0.96, matching the Python version |
+| Full pipeline + golden test | Planned | C++ output matches Python on the same ride |
+| Pi 5 benchmark | Planned | Faster than real time on one core |
+
 Causal IMU preprocessing for mountain-bike suspension and airtime: estimate **front-fork travel** from two cheap IMUs (axle + frame) and detect **airtime and impacts**, in real time, on simulated rides.
 
 It is a small, self-contained prototype of an IMU preprocessing library: every stage is causal, so the same code runs on a live sensor stream (for example on a Raspberry Pi) and on recorded rides, with identical results.
